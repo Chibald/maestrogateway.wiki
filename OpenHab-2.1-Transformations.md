@@ -24,7 +24,7 @@ You can use multiple transformations on this property.
 This one will transform the stove state to readable text so you can use it on items in your sitemap:
 maestro_stovestate_text.map
 
-`0 = Disabled
+`0 = Off
 1 = Set Warm Cold
 2 = Cleaning Cold
 3 = Loading Cold
@@ -46,6 +46,61 @@ maestro_stovestate_text.map
 41 = Cooling
 42 = Low Cleaning
 43 = High Cleaning
+44 = UNLOCKING SCREW
+45 = AUTO ECO
+46 = Standby
+48 = Diagnostics
+49 = LOADING AUGER
+50 = Error A01 - Ignition failed
+51 = Error A02 - No flame
+52 = Error A03 - Tank overheating
+53 = Error A04 - Flue gas temperature too high
+54 = Error A05 - Duct obstruction - Wind
+55 = Error A06 - Bad printing
+56 = Error A09 - SMOKE PROBE
+57 = Error A11 - GEAR MOTOR
+58 = Error A13 - MOTHERBOARD TEMPERATURE
+59 = Error A14 - DEFECT ACTIVE
+60 = Error A18 - WATER TEMP ALARM
+61 = Error A19 - FAULTY WATER PROBE
+62 = Error A20 - FAILURE OF AUXILIARY PROBE
+63 = Error A21 - PRESSURE SWITCH ALARM
+64 = Error A22 - ROOM PROBE FAULT
+65 = Error A23 - BRAZIL CLOSING FAULT
+66 = Error A12 - MOTOR REDUCER CONTROLLER FAILURE
+67 = Error A17 - ENDLESS SCREW JAM
+69 = WAITING FOR SECURITY ALARMS
+-=- `
+
+#### Stove_State to text ####
+This one will transform the stove state to readable text so you can use it on items in your sitemap.
+This one transform the mainn states to "Off", On" and "Start Up".
+You can use this in your main sitemap where you maybe dont want to show all the different states that exist.
+
+maestro_stovestate_simple_text.map
+
+`0 = Off
+1 = On
+2 = On
+3 = Start up
+4 = Start up
+5 = Start up
+6 = On
+7 = On
+8 = Start up
+9 = Start up
+10 = Start up
+11 = On
+12 = On
+13 = On
+14 = On
+15 = On
+30 = Diagnostics
+31 = On
+40 = Extinguish
+41 = Cooling
+42 = On
+43 = On
 44 = UNLOCKING SCREW
 45 = AUTO ECO
 46 = Standby
