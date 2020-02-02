@@ -2,6 +2,7 @@
 Some properties use a numeric state that you can transform to a readable state.
 
 ### Power_Level ###
+maestro_powelevel.map
 `11=1
 12=2
 13=3
@@ -9,16 +10,17 @@ Some properties use a numeric state that you can transform to a readable state.
 15=5`
 
 ### Season Mode ### 
+maestro_seasonmode.map
 `0=Winter
 1=Summer`
 
 ### Stove State ###
-The stove state is a long list of states the stove cyckles trough when operating.
+The stove state is a long list of states the stove cycles trough when operating.
 You can use multiple transformations on this property.
 
 #### Stove_State to text ####
 This one will transform the stove state to readable text so you can use it on items in your sitemap:
-
+maestro_stovestate_text.map
 `0 = Disabled
 1 = Set Warm Cold
 2 = Cleaning Cold
@@ -78,6 +80,7 @@ There is an extra value,
 
 I've added it because i don't want to be able to operate the stove when it's in a error mode or when it is powering down or powering up.
 
+masestro_stovestate_numeric.map
 `0=0
 1=1
 2=1
