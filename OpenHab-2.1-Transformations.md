@@ -67,7 +67,7 @@ This one will transform the stove state to readable text so you can use it on it
 69 = WAITING FOR SECURITY ALARMS
 -=- `
 
-#### Stove_State to number####
+#### Stove_State to number ####
 This one will transform the stove state to number that you can use on a switch.
 
 0 = Off 
