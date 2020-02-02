@@ -1,6 +1,6 @@
 ```
-String  Maestro_Stove_State         "Kachel [MAP(maestro_stovestate.map):%s]"                       { mqtt="<[mosquitto:PUBmcz:state:JSONPATH($.Stove_State):.*Stove_State.*]" }
-String  Maestro_Stove_State_ONOFF   "Kachel [MAP(maestro_stovestate_onoff_text.map):%s]"            { mqtt="<[mosquitto:PUBmcz:state:JSONPATH($.Stove_State):.*Stove_State.*]" }
+String  Maestro_Stove_State         "Stove [MAP(maestro_stovestate.map):%s]"                       { mqtt="<[mosquitto:PUBmcz:state:JSONPATH($.Stove_State):.*Stove_State.*]" }
+String  Maestro_Stove_State_ONOFF   "Stove  [MAP(maestro_stovestate_onoff_text.map):%s]"            { mqtt="<[mosquitto:PUBmcz:state:JSONPATH($.Stove_State):.*Stove_State.*]" }
 
 Number  Maestro_Ambient_Temperature                 { mqtt="<[mosquitto:PUBmcz:state:JSONPATH($.Ambient_Temperature):.*Ambient_Temperature.*]" }
 Number  Maestro_Temperature_Setpoint_Proxy          { mqtt="<[mosquitto:PUBmcz:state:JSONPATH($.Temperature_Setpoint):.*Temperature_Setpoint.*]" }
