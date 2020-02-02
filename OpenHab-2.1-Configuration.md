@@ -13,6 +13,12 @@ Some properties use a numeric state that you can transform to a readable state.
 1=Summer`
 
 ### Stove State ###
+The stove state is a long list of states the stove cyckles trough when operating.
+You can use multiple transformations on this property.
+
+#### Stove_State to text ####
+This one will transform the stove state to readable text so you can use it on items in your sitemap:
+
 `0 = Disabled
 1 = Set Warm Cold
 2 = Cleaning Cold
@@ -60,3 +66,64 @@ Some properties use a numeric state that you can transform to a readable state.
 67 = Error A17 - ENDLESS SCREW JAM
 69 = WAITING FOR SECURITY ALARMS
 -=- `
+
+#### Stove_State to number####
+This one will transform the stove state to number that you can use on a switch.
+
+0 = Off 
+1 = On
+
+There is an extra value, 
+2 = Busy / Wait
+
+I've added it because i don't want to be able to operate the stove when it's in a error mode or when it is powering down or powering up.
+
+`0=0
+1=1
+2=1
+3=2
+4=2
+5=2
+6=1
+7=1
+8=2
+9=2
+10=2
+11=1
+12=1
+13=1
+14=1
+15=1
+30=2
+31=1
+40=2
+41=2
+42=2
+43=2
+44=2
+45=1
+46=1
+48=2
+49=1
+50=2
+51=2
+52=2
+53=2
+54=2
+55=2
+56=2
+57=2
+58=2
+59=2
+60=2
+61=2
+62=2
+63=2
+64=2
+65=2
+66=2
+67=2
+69=2
+-=2
+`
+
