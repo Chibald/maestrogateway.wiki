@@ -4,17 +4,21 @@ Some properties use a numeric state that you can transform to a readable state.
 ### Power_Level ###
 maestro_powelevel.map
 
-`11=1
+```
+11=1
 12=2
 13=3
 14=4
-15=5`
+15=5
+```
 
 ### Season Mode ### 
 maestro_seasonmode.map
 
-`0=Winter
-1=Summer`
+```
+0=Winter
+1=Summer
+```
 
 ### Stove State ###
 The stove state is a long list of states the stove cycles trough when operating.
@@ -24,7 +28,8 @@ You can use multiple transformations on this property.
 This one will transform the stove state to readable text so you can use it on items in your sitemap:
 maestro_stovestate_text.map
 
-`0 = Off
+```
+0 = Off
 1 = Set Warm Cold
 2 = Cleaning Cold
 3 = Loading Cold
@@ -70,7 +75,7 @@ maestro_stovestate_text.map
 66 = Error A12 - MOTOR REDUCER CONTROLLER FAILURE
 67 = Error A17 - ENDLESS SCREW JAM
 69 = WAITING FOR SECURITY ALARMS
--=- `
+-=- ```
 
 #### Stove_State to text ####
 This one will transform the stove state to readable text so you can use it on items in your sitemap.
@@ -79,7 +84,8 @@ You can use this in your main sitemap where you maybe dont want to show all the 
 
 maestro_stovestate_simple_text.map
 
-`0 = Off
+```
+0 = Off
 1 = On
 2 = On
 3 = Start up
@@ -125,7 +131,7 @@ maestro_stovestate_simple_text.map
 66 = Error A12 - MOTOR REDUCER CONTROLLER FAILURE
 67 = Error A17 - ENDLESS SCREW JAM
 69 = WAITING FOR SECURITY ALARMS
--=- `
+-=- ```
 
 #### Stove_State to number ####
 This one will transform the stove state to number that you can use on a switch.
@@ -140,7 +146,8 @@ I've added it because i don't want to be able to operate the stove when it's in 
 
 maestro_stovestate_numeric.map
 
-`0=0
+```
+0=0
 1=1
 2=1
 3=2
@@ -187,5 +194,5 @@ maestro_stovestate_numeric.map
 67=2
 69=2
 -=2
-`
+```
 
