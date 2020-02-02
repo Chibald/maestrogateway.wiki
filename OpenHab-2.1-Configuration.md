@@ -13,8 +13,8 @@ Some properties use a numeric state that you can transform to a readable state.
 1=Summer`
 
 ### Stove State ###
-`0 = Disabled`
-`1 = Set Warm Cold`
+`0 = Disabled
+1 = Set Warm Cold`
 `2 = Cleaning Cold`
 `3 = Loading Cold`
 `4 = Start 1 Cold`
