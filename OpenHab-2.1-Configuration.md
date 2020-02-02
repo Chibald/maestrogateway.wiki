@@ -1,4 +1,4 @@
-##Transformations##
+## Transformations ##
 Some properties use a numeric state that you can transform to a readable state.
 
 ### Power_Level ###
