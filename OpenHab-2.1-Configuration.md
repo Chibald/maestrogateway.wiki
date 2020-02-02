@@ -59,4 +59,4 @@ Some properties use a numeric state that you can transform to a readable state.
 66 = Error A12 - MOTOR REDUCER CONTROLLER FAILURE
 67 = Error A17 - ENDLESS SCREW JAM
 69 = WAITING FOR SECURITY ALARMS
-- = -`
+-= -`
