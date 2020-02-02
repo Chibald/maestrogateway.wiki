@@ -17,7 +17,13 @@ end
 ## Temperature Setpoint ##
 
 ```
-rule "Send MQTT message to maestro deameon"
+val Maestro_Temperature_Setpoint_Manual = 0
+var Timer Temperature_Setpoint_Send = null
+var Timer Temperature_Setpoint_Expire = null
+```
+
+```
+rule "Send MQTT message to maestro daemeon"
 when
 	Item Maestro_Temperature_Setpoint changed
 then    
